@@ -23,5 +23,6 @@ configure git
 
 fetch the repository (_clone_ a repository - like cvs checkout)- git will create in the current directory a subdirectory _phase_ 
 *  `git clone https://github.com/flechsig/phase.git`
- 
+* `git add file.c`
+* `git commit -m 'new file'`
 
