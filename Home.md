@@ -29,4 +29,5 @@ fetch the repository (_clone_ a repository - like cvs checkout)- git will create
 * `git diff`
 * `git rm filename`
 * `git mv file_from file_to`
+* `git log`
 
