@@ -31,4 +31,6 @@ fetch the repository (_clone_ a repository - like cvs checkout)- git will create
 * `git mv file_from file_to`
 * `git log`
 * `git remote -v` shows the original repository
+* `git fetch`
+* `git push`
 
