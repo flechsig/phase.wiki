@@ -19,6 +19,8 @@ configure git
 * `git config --global user.name "Uwe Flechsig"`
 * `git config --global user.email "uwe.flechsig@psi.ch"`
 * `git config --global core.editor emacs`
+* `git config --global alias.co checkout`
+* `git config --global alias.ci commit`
 * `git config --list`
 
 fetch the repository (_clone_ a repository - like cvs checkout)- git will create in the current directory a subdirectory _phase_ 
