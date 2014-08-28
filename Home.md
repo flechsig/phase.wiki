@@ -26,4 +26,5 @@ fetch the repository (_clone_ a repository - like cvs checkout)- git will create
 * `git add file.c`
 * `git commit -m 'new file'`
 * `git status`
+* `git diff`
 
