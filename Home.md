@@ -14,3 +14,6 @@ PHASE is a physical optics software package.
 
 ## Help
 ### git
+`git config --global user.name "Uwe Flechsig"`
+`git config --global user.email "uwe.flechsig@psi.ch"`
+`
