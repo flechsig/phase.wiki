@@ -2,8 +2,8 @@
 
 PHASE is a physical optics software package. 
 
-Features
+## Features
 
-Installation
+## Installation
 
-Examples
+## Examples
