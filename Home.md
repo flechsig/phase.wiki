@@ -13,8 +13,8 @@ PHASE is a physical optics software package.
 ## Documentation
 
 ## Help
-[a git book](http://git-scm.com/book/)
-### git - getting started
+
+### git - getting started [book](http://git-scm.com/book/)
 configure git
 * `git config --global user.name "Uwe Flechsig"`
 * `git config --global user.email "uwe.flechsig@psi.ch"`
