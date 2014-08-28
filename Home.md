@@ -14,7 +14,7 @@ PHASE is a physical optics software package.
 
 ## Help
 ### git - getting started
-* * configure git
+configure git
 * `git config --global user.name "Uwe Flechsig"`
 * `git config --global user.email "uwe.flechsig@psi.ch"`
 * fetch the repository- git will create in the current directory a subdirectory _phase_ 
