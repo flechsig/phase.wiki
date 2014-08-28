@@ -18,6 +18,8 @@ PHASE is a physical optics software package.
 configure git
 * `git config --global user.name "Uwe Flechsig"`
 * `git config --global user.email "uwe.flechsig@psi.ch"`
+* `git config --global core.editor emacs`
+* `git --list`
 
 fetch the repository (_clone_ a repository - like cvs checkout)- git will create in the current directory a subdirectory _phase_ 
 *  `git clone https://github.com/flechsig/phase.git`
