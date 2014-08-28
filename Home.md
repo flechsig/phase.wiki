@@ -6,4 +6,11 @@ PHASE is a physical optics software package.
 
 ## Installation
 
+## Contribution
+
 ## Examples
+
+## Documentation
+
+## Help
+* git
