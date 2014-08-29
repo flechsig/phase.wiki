@@ -8,8 +8,8 @@ PHASE is a physical optics software package.
 
 ## Programs/ Tools
 
-### fkoe numerical Fresnel- Kirchhoff integration
- FresnelKirchhoff
+* [fkoe](http://git-scm.com/book/) - numerical solution of Fresnel- Kirchhoff integral
+ 
 
 ## Examples
 
