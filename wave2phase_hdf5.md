@@ -1,2 +1,2 @@
 # wave2phase_hdf5 
-command line utility to generate a _phase_hdf5_ type file out of wave files, i.e. 4 files (eyre, eyim, ezre, ezim). The program also works for multiple time slices.
+command line utility to generate a [phase_hdf5](https://github.com/flechsig/phase/wiki/phase_hdf5) type file out of wave files, i.e. 4 files (eyre, eyim, ezre, ezim). The program also works for multiple time slices.
