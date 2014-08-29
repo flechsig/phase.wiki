@@ -2,8 +2,8 @@
 command line utility to generate a [phase_hdf5](https://github.com/flechsig/phase/wiki/phase_hdf5) type file out of wave files, i.e. 4 files (eyre, eyim, ezre, ezim). The program also works for multiple time slices.
 
 ### usage
-`**********************************************************************************************************`
-`usage: wave2phase_hdf5 list_of_slices outputfile`
+`**********************************************************************************************************
+`usage: wave2phase_hdf5 list_of_slices outputfile
 `separator is a <space>`
 `one slice itself is the following list: time_as_double eyrealfilename eyimagfilename ezrealfilename ezimagfilename`
 `example: wave2phase_hdf5 0.5  eyreal1 eyimag1 ezreal1 ezimag1 1.0  eyreal2 eyimag2 ezreal2 ezimag2 output.hdf5`
