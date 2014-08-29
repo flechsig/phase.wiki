@@ -6,7 +6,10 @@ PHASE is a physical optics software package.
 
 ## Installation
 
-## Contribution
+## Programs/ Tools
+
+### fkoe numerical Fresnel- Kirchhoff integration
+ FresnelKirchhoff
 
 ## Examples
 
