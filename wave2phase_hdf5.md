@@ -3,7 +3,7 @@ command line utility to generate a [phase_hdf5](https://github.com/flechsig/phas
 
 ### usage
 >
-*************************************************************************************************
+>*************************************************************************************************
 `usage: wave2phase_hdf5 list_of_slices outputfile`
 separator is a <space>
 one slice itself is the following list: time_as_double eyrealfilename eyimagfilename ezrealfilename ezimagfilename
