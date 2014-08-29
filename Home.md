@@ -10,7 +10,9 @@ PHASE is a physical optics software package.
 
 * [fkoe](https://github.com/flechsig/phase/wiki/fkoe-FresnelKirchhoff) - numerical solution of Fresnel- Kirchhoff integral
 * [fkoempi](https://github.com/flechsig/phase/wiki/fkoempi-FresnelKirchhoff) - numerical solution of Fresnel- Kirchhoff integral using mpi
- 
+
+### utilities
+* [wave2phase_hdf5](https://github.com/flechsig/phase/wiki/wave2phase_hdf5) 
 
 ## Examples
 
