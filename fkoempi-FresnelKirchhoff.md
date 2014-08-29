@@ -1,0 +1,2 @@
+# fkoempi
+similar to [fkoe](https://github.com/flechsig/phase/wiki/fkoe-FresnelKirchhoff) but does only the integration, no source generation nor pathlength evaluation. It runs on mpi clusters i.e. can be much faster. The tool is not yet fully debugged.
