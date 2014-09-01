@@ -16,7 +16,7 @@ PHASE is a physical optics software package.
 * [phaseopti](https://github.com/flechsig/phase/wiki/phaseopti) - optimize beamlines
 * [phaseqt](https://github.com/flechsig/phase/wiki/phaseqt) - full featured program with qt gui
 * [phasesrv](https://github.com/flechsig/phase/wiki/phaseqt) - server version of phase
-* [PhaseStation](https://github.com/flechsig/phase/wiki/PhaseStation) - live version, isi file- phase from CD, USB or virtual 
+* [PhaseStation](https://github.com/flechsig/phase/wiki/PhaseStation) - live version, iso file- phase from CD, USB or virtual 
 
 ### file types
 * [genesis_hdf5](https://github.com/flechsig/phase/wiki/genesis_hdf5)
