@@ -1,2 +1,2 @@
 # Genesis to Phase
-Copy Genesis hdf5 to Phase hdf5.
+Command line utility to copy [Genesis hdf5](https://github.com/flechsig/phase/wiki/genesis_hdf5) to [Phase hdf5](https://github.com/flechsig/phase/wiki/phase_hdf5).
