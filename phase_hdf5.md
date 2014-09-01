@@ -1,4 +1,6 @@
 # phase_hdf5
+The structure contains the wavelength, three vectors z, y and time and a 4-dimensional double array for the electrical field as function of space and time. 
+
 
 Definition of phase hdf5 data structure:
 
