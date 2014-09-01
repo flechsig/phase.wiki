@@ -56,7 +56,7 @@ fetch the repository (_clone_ a repository - like cvs checkout)- git will create
 * `git mv file_from file_to`
 * `git log`
 * `git remote -v` shows the original repository
-* `git remote set-url origin https://flechsig@github.com/flechsig/phase.git` sets the personal url if I fist checked out with anonymous or switch to ssh
+* `git remote set-url origin https://flechsig@github.com/flechsig/phase.git` sets the personal url if I first checked out with anonymous or want to switch to ssh
 * `git fetch`
 * `git push`
 
