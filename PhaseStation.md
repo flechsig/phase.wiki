@@ -6,4 +6,4 @@ Do as root a command similar to
 
 change path and device name to you environment **!! be careful it overwrites the disk  `of=/dev/sdxx` check twice with `dmesg` to be sure about the correct name !!**
 
-Log in as phaseuser with identical password, phaseqt starts automatically.
+Log in as phaseuser with identical password, phaseqt starts automatically. The iso file has been generated with [http://opsnsuse.org][kiwi]
