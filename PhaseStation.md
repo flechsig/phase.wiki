@@ -4,6 +4,6 @@ Do as root a command similar to
 
 `dd if=/path/phasestation.iso of=/dev/sdxx bs=10000000`
 
-change path and device name to you environment !! be careful it overwrites the disk  `of=/dev/sdxx` check twice with `dmesg` to be sure about the correct name !!
+change path and device name to you environment **!! be careful it overwrites the disk  `of=/dev/sdxx` check twice with `dmesg` to be sure about the correct name !!**
 
 Log in as phaseuser with identical password, phaseqt starts automatically.
