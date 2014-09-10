@@ -7,10 +7,12 @@ Besides integration fkoe can generate a Gaussian source, an optical element and 
 ### Gaussian Source
 parameters: lambda: 10nm, waist: 70mum, size: 1.6mm^2, points: 301^2, drift: 5m
 
+[statistics](https://github.com/flechsig/phase/tree/master/src/examples/fkoe/fkoe_source.h5.statistics.txt): fwhm: 280 mum, rms: 119 mum, intensity: 0.5W, max: 5.6e6 W/m^2 
+
 [hdf5 file](https://github.com/flechsig/phase/tree/master/src/examples/fkoe/fkoe_source.h5)
 
-[statistics](https://github.com/flechsig/phase/tree/master/src/examples/fkoe/fkoe_source.h5.statistics.txt)
+![Intensity](https://github.com/flechsig/phase/tree/master/src/examples/fkoe/fkoe_source.h5.plotintensity.png)
 
 ![Intensity](https://github.com/flechsig/phase/tree/master/src/examples/fkoe/fkoe_source.h5.fkoe_source.h5.plotintensity.png).
 
-![Intensity](https://github.com/flechsig/phase/tree/master/src/examples/fkoe/fkoe_source.h5.fkoe_source.h5.plotphase.png).
+![phase](https://github.com/flechsig/phase/tree/master/src/examples/fkoe/fkoe_source.h5.fkoe_source.h5.plotphase.png).
