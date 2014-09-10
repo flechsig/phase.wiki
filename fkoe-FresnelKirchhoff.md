@@ -18,11 +18,10 @@ parameters: lambda: 10nm, waist: 70mum, size: 1.6mm^2, points: 301^2, drift: 5m
 ### Result
 parameter: source to image, toroid 10m:0.5m, 88 deg, y: -10..20mum, 101 points, z: -10..10mum 51points
 
-
-
 [statistics](https://github.com/flechsig/phase/tree/master/src/examples/fkoe/fkoe_result_wave.h5.statistics.txt): zfwhm: 3.7 mum, zrms: 1.6 mum, yfwhm: 5.4 mum, yrms: 2.3 mum, intensity: 0.47W, max: 1.4e10 W/m^2 
 
 [hdf5 file](https://github.com/flechsig/phase/tree/master/src/examples/fkoe/fkoe_result_wave.h5)
 
 ![Intensity](https://github.com/flechsig/phase/blob/master/src/examples/fkoe/fkoe_result_wave.h5.plotintensity.png)
+![Intensity_surface](https://github.com/flechsig/phase/blob/master/src/examples/fkoe/fkoe_result_wave.h5.plotintensity_surface.png)
 ![phase](https://github.com/flechsig/phase/blob/master/src/examples/fkoe/fkoe_result_wave.h5.plotphaseunwrap.png).
