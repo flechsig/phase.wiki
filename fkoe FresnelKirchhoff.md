@@ -3,7 +3,7 @@ fkoe is stand-allone program which does a numerical solution of the Fresnel- Kir
 
 Besides integration fkoe can generate a Gaussian source, an optical element and evaluate the optical path. The power in the Gaussian source is normalized to 1W. Output files in [wave_file](https://github.com/flechsig/phase/wiki/wave_file) format and [phase_hdf5](https://github.com/flechsig/phase/wiki/phase_hdf5) format are provided.
 
-## Examples
+## Example
 ### Gaussian Source
 parameters: lambda: 10nm, waist: 70mum, size: 1.6mm^2, points: 301^2, drift: 5m
 
@@ -17,6 +17,8 @@ parameters: lambda: 10nm, waist: 70mum, size: 1.6mm^2, points: 301^2, drift: 5m
 
 ### Result
 parameter: source to image, toroid 10m:0.5m, 88 deg, y: -10..20mum, 101 points, z: -10..10mum 51points
+
+(not yet correct)
 
 [statistics](https://github.com/flechsig/phase/tree/master/src/examples/fkoe/fkoe_source.h5.statistics.txt): fwhm: 280 mum, rms: 119 mum, intensity: 0.5W, max: 5.6e6 W/m^2 
 
