@@ -11,7 +11,7 @@ parameters: lambda: 10nm, waist: 70mum, size: 1.6mm^2, points: 301^2, drift: 5m
 
 [hdf5 file](https://github.com/flechsig/phase/tree/master/src/examples/fkoe/fkoe_source.h5)
 
-![Intensity](https://github.com/flechsig/phase/tree/master/src/examples/fkoe/fkoe_source.h5.plotintensity.png)
+[Intensity](https://github.com/flechsig/phase/tree/master/src/examples/fkoe/fkoe_source.h5.plotintensity.png)
 
 ![Intensity](https://github.com/flechsig/phase/tree/master/src/examples/fkoe/fkoe_source.h5.fkoe_source.h5.plotintensity.png).
 
