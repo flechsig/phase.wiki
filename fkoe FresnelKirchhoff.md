@@ -22,6 +22,6 @@ parameter: source to image, toroid 10m:0.5m, 88 deg, y: -10..20mum, 101 points, 
 
 [hdf5 file](https://github.com/flechsig/phase/tree/master/src/examples/fkoe/fkoe_result_wave.h5)
 
-![Intensity](https://github.com/flechsig/phase/blob/master/src/examples/fkoe/fkoe_result_wave.h5.plotintensity.png)
+e1: ![Intensity](https://github.com/flechsig/phase/blob/master/src/examples/fkoe/fkoe_result_wave.h5.plotintensity.png) e2:
 ![Intensity_surface](https://github.com/flechsig/phase/blob/master/src/examples/fkoe/fkoe_result_wave.h5.plotintensity_surface.png)
 ![phase](https://github.com/flechsig/phase/blob/master/src/examples/fkoe/fkoe_result_wave.h5.plotphaseunwrap.png).
