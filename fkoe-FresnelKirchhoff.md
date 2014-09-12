@@ -43,10 +43,8 @@ phase distribution on OE (contour plot, phunwraped)
 ### Result (mode 2, OE to image)
 parameters: same as mode 3, putput files from mode 2 as input,  calculation time: 10 minutes.
 
-[statistics](https://github.com/flechsig/phase/tree/master/src/examples/fkoe/fkoe_result_2.h5.statistics.txt): zfwhm:  mum, zrms:  mum, yfwhm:  mum, yrms:  mum, intensity: W, max:  W/m^2 
+[statistics](https://github.com/flechsig/phase/tree/master/src/examples/fkoe/fkoe_result_2.h5.statistics.txt): almost the same as for mode 1
 
 [hdf5 file](https://github.com/flechsig/phase/tree/master/src/examples/fkoe/fkoe_result_2.h5)
 
-intensity distribution on OE (contour plot) ![Intensity](https://github.com/flechsig/phase/blob/master/src/examples/fkoe/fkoe_result_2.h5.plotintensity.png) 
-phase distribution on OE (contour plot, phunwraped)
-![phase](https://github.com/flechsig/phase/blob/master/src/examples/fkoe/fkoe_result_2.h5.plotphase_phunw.png).
+we skip the plots- since thay look identical to mode 1
