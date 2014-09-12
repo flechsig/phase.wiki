@@ -15,7 +15,7 @@ parameters: lambda: 10nm, waist: 70mum, size: 1.6mm^2, points: 301^2, drift: 5m
 
 ![phase](https://github.com/flechsig/phase/blob/master/src/examples/fkoe/fkoe_source.h5.plotphase.png).
 
-### Result (mode 3)
+### Result (mode 3, source to OE to image)
 parameter: source to image, toroid 10m:0.5m, 88 deg, y: -10..20mum, 101 points, z: -10..10mum 51points, 
 calculation time: 3 hours
 
