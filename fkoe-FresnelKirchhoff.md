@@ -3,7 +3,7 @@ fkoe is stand-allone program which does a numerical solution of the Fresnel- Kir
 
 Besides integration fkoe can generate a Gaussian source, an optical element and evaluate the optical path. The power in the Gaussian source is normalized to 1W. Output files in [wave_file](https://github.com/flechsig/phase/wiki/wave_file) format and [phase_hdf5](https://github.com/flechsig/phase/wiki/phase_hdf5) format are provided.
 
-## Example
+## Examples
 ### Gaussian Source
 parameters: lambda: 10nm, waist: 70mum, size: 1.6mm^2, points: 301^2, drift: 5m
 
@@ -15,7 +15,7 @@ parameters: lambda: 10nm, waist: 70mum, size: 1.6mm^2, points: 301^2, drift: 5m
 
 ![phase](https://github.com/flechsig/phase/blob/master/src/examples/fkoe/fkoe_source.h5.plotphase.png).
 
-### Result
+### Result (mode 3)
 parameter: source to image, toroid 10m:0.5m, 88 deg, y: -10..20mum, 101 points, z: -10..10mum 51points, 
 calculation time: 3 hours
 
@@ -28,3 +28,10 @@ intensity distribution on image plane (surface plot)
 ![Intensity_surface](https://github.com/flechsig/phase/blob/master/src/examples/fkoe/fkoe_result_wave.h5.plotintensity_surface.png)
 phase distribution on image plane (contour plot, unwraped)
 ![phase](https://github.com/flechsig/phase/blob/master/src/examples/fkoe/fkoe_result_wave.h5.plotphaseunwrap.png).
+
+### Result (mode 1)
+parameters: same as mode 3, calculation time: 4 hours
+
+intensity distribution on image plane (contour plot) ![Intensity](https://github.com/flechsig/phase/blob/master/src/examples/fkoe/fkoe_result_1.h5.plotintensity.png) 
+phase distribution on image plane (contour plot, phunwraped)
+![phase](https://github.com/flechsig/phase/blob/master/src/examples/fkoe/fkoe_result_1.h5.plotphase_phunw.png).
