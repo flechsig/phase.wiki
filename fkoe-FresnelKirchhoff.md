@@ -29,8 +29,10 @@ intensity distribution on image plane (surface plot)
 phase distribution on image plane (contour plot, unwraped)
 ![phase](https://github.com/flechsig/phase/blob/master/src/examples/fkoe/fkoe_result_wave.h5.plotphaseunwrap.png).
 
-### Result (mode 1)
+### Result (mode 1, source to OE)
 parameters: same as mode 3, calculation time: 4 hours
+
+[hdf5 file](https://github.com/flechsig/phase/tree/master/src/examples/fkoe/fkoe_result_1.h5)
 
 intensity distribution on image plane (contour plot) ![Intensity](https://github.com/flechsig/phase/blob/master/src/examples/fkoe/fkoe_result_1.h5.plotintensity.png) 
 phase distribution on image plane (contour plot, phunwraped)
