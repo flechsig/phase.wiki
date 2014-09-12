@@ -32,6 +32,8 @@ phase distribution on image plane (contour plot, unwraped)
 ### Result (mode 1, source to OE)
 parameters: same as mode 3, calculation time: 4 hours
 
+[statistics](https://github.com/flechsig/phase/tree/master/src/examples/fkoe/fkoe_result_1.h5.statistics.txt): zfwhm: 806 mum, zrms: 343 mum, yfwhm: 23 mm, yrms: 9.8 mm, intensity: 0.5W, max: 2.4e4 W/m^2 
+
 [hdf5 file](https://github.com/flechsig/phase/tree/master/src/examples/fkoe/fkoe_result_1.h5)
 
 intensity distribution on image plane (contour plot) ![Intensity](https://github.com/flechsig/phase/blob/master/src/examples/fkoe/fkoe_result_1.h5.plotintensity.png) 
