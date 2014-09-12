@@ -36,6 +36,6 @@ parameters: same as mode 3, calculation time: 4 hours
 
 [hdf5 file](https://github.com/flechsig/phase/tree/master/src/examples/fkoe/fkoe_result_1.h5)
 
-intensity distribution on image plane (contour plot) ![Intensity](https://github.com/flechsig/phase/blob/master/src/examples/fkoe/fkoe_result_1.h5.plotintensity.png) 
-phase distribution on image plane (contour plot, phunwraped)
+intensity distribution on OE (contour plot) ![Intensity](https://github.com/flechsig/phase/blob/master/src/examples/fkoe/fkoe_result_1.h5.plotintensity.png) 
+phase distribution on OE (contour plot, phunwraped)
 ![phase](https://github.com/flechsig/phase/blob/master/src/examples/fkoe/fkoe_result_1.h5.plotphase_phunw.png).
