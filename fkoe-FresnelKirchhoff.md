@@ -47,4 +47,4 @@ parameters: same as mode 3, outputput files from mode 2 as input,  calculation t
 
 [hdf5 file](https://github.com/flechsig/phase/tree/master/src/examples/fkoe/fkoe_result_2.h5)
 
-we skip the plots- since thay look identical to mode 1
+we skip the plots- since they look identical to mode 1
