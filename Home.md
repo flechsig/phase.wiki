@@ -3,7 +3,7 @@
 PHASE is a physical optics software package. 
 
 ## Features
-* Sep 23, 2014 add Gaussian Source, as source 1, input waist, nyz, wyz, dist
+* Sep 23, 2014 add Gaussian source, as source 1, input waist, nyz, wyz, dist
 
 ## Installation
 
