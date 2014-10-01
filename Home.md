@@ -44,7 +44,8 @@ configure git
 * `git config --global user.email "uwe.flechsig@psi.ch"`
 * `git config --global core.editor emacs`
 * `git config --global alias.co checkout`
-* `git config --global alias.ci commit`
+* `git config --global alias.ci commit -a`
+* `git config --global alias.mylog log --pretty=format:"%h %ad | %s%d [%an]" --graph --date=short`
 * `git config --list`
 
 fetch the repository (_clone_ a repository - like cvs checkout)- git will create in the current directory a subdirectory _phase_ 
