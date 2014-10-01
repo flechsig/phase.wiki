@@ -64,4 +64,5 @@ fetch the repository (_clone_ a repository - like cvs checkout)- git will create
 * `git remote set-url origin https://flechsig@github.com/flechsig/phase.git` sets the personal url if I first checked out with anonymous or want to switch to ssh
 * `git fetch`
 * `git push`
+* `gitk helloworld.c` shows the history of a file
 
