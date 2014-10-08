@@ -56,8 +56,10 @@ to be done
 parameter: source to image, toroid 10m:0.5m, 88 deg, y: -10..20mum, 101 points, z: -10..10mum 51points, 
 601 points angle grid, -2.2<dy<2.2, -3.6<dz<3.6 [fkoe.phase](https://github.com/flechsig/phase/tree/master/src/examples/fkoe/fkoe.phase)
 
-[statistics](https://github.com/flechsig/phase/tree/master/src/examples/fkoe/fkoe_phaseqt.h5.statistics.txt): zfwhm: 3.7 mum, zrms: 1.6 mum, yfwhm: 5.4 mum, yrms: 2.3 mum, intensity: 0.47W, max: 1.4e10 W/m^2 
+[statistics](https://github.com/flechsig/phase/tree/master/src/examples/fkoe/fkoe_phaseqt.h5.statistics.txt): zfwhm: 3.9 mum, zrms: 1.7 mum, yfwhm: 5.6 mum, yrms: 2.4 mum, intensity: 0.53W, max: 1.15e10 W/m^2 
 
 [hdf5 file](https://github.com/flechsig/phase/tree/master/src/examples/fkoe/fkoe_phaseqt.h5)
 
 intensity distribution on image plane (contour plot) ![Intensity](https://github.com/flechsig/phase/blob/master/src/examples/fkoe/fkoe_phaseqt.h5.plotintensity.png)
+
+!! there is a discrepancy in the sign of the output- in phaseqt we had to say deflection downwards to reproduce the result of fkoe !!
