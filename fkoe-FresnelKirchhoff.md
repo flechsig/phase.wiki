@@ -51,3 +51,11 @@ we skip the plots- since they look identical to mode 1
 
 ### Result optical path
 to be done
+
+### Result phaseqt (for comparison)
+parameter: source to image, toroid 10m:0.5m, 88 deg, y: -10..20mum, 101 points, z: -10..10mum 51points, 
+601 points angle grid, -2.2<dy<2.2, -3.6<dz<3.6
+
+[statistics](https://github.com/flechsig/phase/tree/master/src/examples/fkoe/fkoe_result_wave.h5.statistics.txt): zfwhm: 3.7 mum, zrms: 1.6 mum, yfwhm: 5.4 mum, yrms: 2.3 mum, intensity: 0.47W, max: 1.4e10 W/m^2 
+
+[hdf5 file](https://github.com/flechsig/phase/tree/master/src/examples/fkoe/fkoe_result_wave.h5)
