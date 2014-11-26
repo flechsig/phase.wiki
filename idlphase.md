@@ -2,9 +2,10 @@
 
 example:
 
-    `emf=initphase()
+     emf=initphase()
      emf->gaussbeam
      emf->statistics
-     emf->plotintensity`
+     emf->plotintensity
 
-[fzp example](https://github.com/flechsig/phase/wiki/wave_file)
+[fzp example](https://github.com/flechsig/phase/blob/master/src/examples/fresnel_zone_plate_idl/fresnel_zone_plate_idl_summary.pdf)
+[fzp example script](https://github.com/flechsig/phase/blob/master/src/examples/fresnel_zone_plate_idl/flashfzp.idl)
