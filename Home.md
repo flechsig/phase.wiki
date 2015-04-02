@@ -2,10 +2,13 @@
 
 PHASE is a physical optics software package. 
 
-## Features
+## NEW Features
 * Sep 23, 2014 add Gaussian source, as source 1, input waist, nyz, wyz, dist, power normalized to 1 W
 
 ## Installation
+* [prerequisites](https://github.com/flechsig/phase/wiki/prerequisites)
+* [configuration](https://github.com/flechsig/phase/wiki/configuration)
+* [build](https://github.com/flechsig/phase/wiki/build)
 
 ## Programs/ Tools
 
