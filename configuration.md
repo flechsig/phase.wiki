@@ -6,6 +6,6 @@ On a standard linux installation with root access the additional packages can ea
 `./configure --help` prints the options
 
 ## main configure options 
-*`--with-hdf5=/usr/local/hdf5/bin/h5cc` the path to h5cc in case hdf5 is not found in standard paths
-*`--with-mpi=no` default is auto i.e. it uses an mpi compiler if available (mpi is an experimantal feature - turn it  of in case it makes problems)
+* `--with-hdf5=/usr/local/hdf5/bin/h5cc` the path to h5cc in case hdf5 is not found in standard paths
+* `--with-mpi=no` default is auto i.e. it uses an mpi compiler if available (mpi is an experimantal feature - turn it  of in case it makes problems)
 * `--enable-debug` generates some debug messages on the console
