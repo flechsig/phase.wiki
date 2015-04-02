@@ -3,4 +3,7 @@ Phase uses the GNU autoconfig tools to create the makefiles for the individual i
 
 On a standard linux installation with root access the additional packages can easily be installed on their default paths- the configuration is straight forward. With packages in non-standard paths and without root access the configuration can become challenging.
 
-_./configure --help_ prints the options 
+`./configure --help` prints the options
+
+## main configure options 
+*`--with-hdf5=/usr/local/hdf5/bin/h5cc` the path to h5cc 
