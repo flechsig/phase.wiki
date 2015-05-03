@@ -28,6 +28,7 @@ PHASE is a physical optics software package.
 * [wave_file](https://github.com/flechsig/phase/wiki/wave_file)
 
 ### utilities
+* [add_phaseu_2h5](https://github.com/flechsig/phase/wiki/add_phaseu_2h5)
 * [genesis_hdf5_2wave](https://github.com/flechsig/phase/wiki/genesis_hdf5_wave) 
 * [genesis2phase_hdf5](https://github.com/flechsig/phase/wiki/genesis2phasehdf5) 
 * [phase_hdf5_2wave](https://github.com/flechsig/phase/wiki/phase_hdf5_2wave) 
