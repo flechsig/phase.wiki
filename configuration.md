@@ -10,4 +10,4 @@ On a standard linux installation with root access the additional packages can ea
 * `--with-mpi=no` default is auto i.e. it uses an mpi compiler if available (mpi is an experimantal feature - turn it  off in case it makes problems)
 * `--enable-debug` generates some debug messages on the console
 * `--with-Qt-dir=/usr/local/Trolltech/Qt-5.4.0` the path to Qt
-* `--with-qwt=/usr/local/qwt-6.1.2` the path to qwt %X% qwt must be compiled with the right Qt version 
+* `--with-qwt=/usr/local/qwt-6.1.2` the path to qwt !! qwt must be compiled with the right Qt version 
