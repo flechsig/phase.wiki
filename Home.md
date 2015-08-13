@@ -3,6 +3,7 @@
 PHASE is a physical optics software package. 
 
 ## NEW Features
+* Aug 13, 2015 GNU gfortran compiler can also be used
 * Sep 23, 2014 add Gaussian source, as source 1, input waist, nyz, wyz, dist, power normalized to 1 W
 
 ## Installation
