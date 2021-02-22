@@ -5,6 +5,8 @@ PHASE is a physical optics software package.
 ## NEW Features
 * Aug 13, 2015 GNU gfortran compiler can also be used
 * Sep 23, 2014 add Gaussian source, as source 1, input waist, nyz, wyz, dist, power normalized to 1 W
+* May 7, 2020 VLS grating- suggest vls parameters
+* Oct 29, 2020 phasepython - reflec function
 
 ## Installation
 * [prerequisites](https://github.com/flechsig/phase/wiki/prerequisites)
