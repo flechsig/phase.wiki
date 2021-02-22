@@ -17,10 +17,11 @@ PHASE is a physical optics software package.
 
 * [fkoe](https://github.com/flechsig/phase/wiki/fkoe-FresnelKirchhoff) - numerical solution of Fresnel- Kirchhoff integral
 * [fkoempi](https://github.com/flechsig/phase/wiki/fkoempi-FresnelKirchhoff) - numerical solution of Fresnel- Kirchhoff integral using mpi
-* [idlphase](https://github.com/flechsig/phase/wiki/idlphase) - idl interface and tool box
+* [idlphase](https://github.com/flechsig/phase/wiki/idlphase) - idl interface and tool box (obsolete - replaced by phasepython)
 * [phaseextract](https://github.com/flechsig/phase/wiki/phaseextract) - calculate individual abberrations
 * [phasempi](https://github.com/flechsig/phase/wiki/phasempi) - mpi version of phase
 * [phaseopti](https://github.com/flechsig/phase/wiki/phaseopti) - optimize beamlines
+* [phasepython](https://github.com/flechsig/phase/wiki/phasepython) - python interface and tool box
 * [phaseqt](https://github.com/flechsig/phase/wiki/phaseqt) - full featured program for physical optics, geometrical optics and Fourier optics with qt gui
 * [phasesrv](https://github.com/flechsig/phase/wiki/phaseqt) - server version of phase
 * [PhaseStation](https://github.com/flechsig/phase/wiki/PhaseStation) - live version, iso file- phase from CD, USB or virtual 
