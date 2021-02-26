@@ -45,6 +45,8 @@ PHASE is a physical optics software package.
 ## Examples
 
 ## Documentation
+* [Beginners Guide to PHASE](https://github.com/flechsig/phase/)
+* [phase4idl](MANUAL-phase4idl.pdf)
 
 ## Help
 
